@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Virtual Piano</title>
+    
+    <style>
+        body{
+            margin: 0;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: #222;
+            font-family: Arial, sans-serif;
+        }
+        .container{
+            text-align: center;
+        }
+        
+        
+        /* Piano box */
+        #piano{
+            position: relative;
+            display: flex;
+            padding-top: 70px;
+        }
+        
+        #piano h1{
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            color: white;
+            margin: 0;
+            font-size: 35px;
+        }
+        
+        
+        /* White keys */
+        .white{
+            width: 80px;
+            height: 300px;
+            background: white;
+            border: 1px solid black;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            padding-bottom: 10px;
+            font-weight: bold;
+            cursor: pointer;
+            box-sizing: border-box;
+        }
+        
+        /* Black keys */
+        .black{
+            position: absolute;
+            top: 70px;              
+            width: 50px;
+            height: 180px;
+            background: black;
+            color: white;
+            display: flex;
+            justify-content: center;
+            align-items: flex-end;
+            padding-bottom: 10px;
+            border-radius: 0 0 5px 5px;
+            cursor: pointer;
+            z-index: 2;            
+            box-sizing: border-box;
+        }
+        
+        /* Click effect */
+        .white:active{
+            background: #ddd;
+        }
+        
+        .black:active{
+            background: #444;
+        }
+        
+        /* Black key positions */
+        .b1{
+            left: 55px;      
+        }
+        
+        .b2{
+            left: 135px;     
+        }
+        .b3{
+            left: 295px;     
+        }
+        .b4{
+            left: 375px;     
+        }
+        .b5{
+            left: 455px;    
+        }
+    
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <div id="piano">
+            <h1>Virtual Piano</h1>
+            <div class="white">C</div>          
+            <div class="white">D</div>
+            <div class="white">E</div>
+            <div class="white">F</div>
+            <div class="white" >G</div>
+            <div class="white">A</div>
+            <div class="white">B</div>
+            
+            <div class="black b1">C#</div>
+            <div class="black b2">D#</div>
+            <div class="black b3">F#</div>
+            <div class="black b4">G#</div>
+            <div class="black b5">A#</div>
+        </div>
+    </div>
+    <audio id="C" src="./samples/piano/a48.mp3"></audio>
+    <audio id="D" src="./samples/piano/a49.mp3"></audio>
+    <audio id="E" src="./samples/piano/a50.mp3"></audio>
+    <audio id="F" src="./samples/piano/a51.mp3"></audio>
+    <audio id="G" src="./samples/piano/a52.mp3"></audio>
+    <audio id="A" src="./samples/piano/a53.mp3"></audio>
+    <audio id="B" src="./samples/piano/a54.mp3"></audio>
+   
+    <audio id="C#" src="./samples/piano/a55.mp3"></audio>
+    <audio id="D#" src="./samples/piano/a56.mp3"></audio>
+    <audio id="F#" src="./samples/piano/a57.mp3"></audio>
+    <audio id="G#" src="./samples/piano/a65.mp3"></audio>
+    <audio id="A#" src="./samples/piano/a66.mp3"></audio>
+    
+
+    <script src="code.js"></script>
+</body>
+</html>
