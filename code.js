@@ -1,7 +1,5 @@
 function playSound(piano){
-
     const audio = document.getElementById(piano);
-
     if(audio){
         audio.currentTime = 0;
         audio.play();
